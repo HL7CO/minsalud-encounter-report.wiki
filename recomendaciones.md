@@ -1,4 +1,4 @@
-[< Volver a prueba de concepto](prueba-concepto.md) | [Inicio](Home.md) 
+[< Volver a prueba de concepto](https://github.com/HL7CO/minsalud-encounter-report/wiki/prueba-concepto) | [Inicio](https://github.com/HL7CO/minsalud-encounter-report/wiki/Home)
 # 5. Recomendaciones
 
 Antes de replicar el ejercicio para uso en producción...
@@ -27,7 +27,7 @@ Como resultado de la fase de diseño (HIE JAD Camp), se obtendrá una descripci�
 
 Dichas reglas y restricciones se documentan en guías de implementación comprensibles y disponibles para los implementadores / desarrolladores. (markdown, repositorios git, etc.).  
 
-Para su puesta en producción, se debe desarrollar uno o más recursos FHIR de conformidad para el perfilamiento, que contengan el conjunto de definiciones de elementos de datos y sus reglas de uso asociadas.
+Para su puesta en producción, se debe desarrollar uno o más recursos FHIR de conformidad para el perfilamiento (StructureDefinition), que contengan el conjunto de definiciones de elementos de datos y sus reglas de uso asociadas.
 
 Las ontologías, terminologías o enumeraciones e conceptos a utilizar dentro del perfil, deben incluirse en la documentación.  
 
@@ -54,4 +54,4 @@ La participación exitosa en las pruebas realizadas durante el connectathon pued
 Se recomienda la participación de los responsables de la plataforma de interoperabilidad del estado (X-Road).
 
 
-[< Volver a prueba de concepto](prueba-concepto.md) | [Inicio](Home.md) 
+[< Volver a prueba de concepto](https://github.com/HL7CO/minsalud-encounter-report/wiki/prueba-concepto) | [Inicio](https://github.com/HL7CO/minsalud-encounter-report/wiki/Home)
