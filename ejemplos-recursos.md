@@ -1,4 +1,4 @@
-[< Volver a análisis del escenario](analisis-escenario.md) | [Inicio](Home.md) | [Ir a prueba de concepto >](prueba-concepto.md)
+[< Volver a análisis del escenario](https://github.com/HL7CO/minsalud-encounter-report/wiki/analisis-escenario) | [Inicio](https://github.com/HL7CO/minsalud-encounter-report/wiki/Home) | [Ir a prueba de concepto >](https://github.com/HL7CO/minsalud-encounter-report/wiki/prueba-concepto)
 
 # 3. Ejemplos de recursos
 
@@ -83,7 +83,7 @@ Los elementos de datos en el recurso Patient incluyen información de identifica
 
 Ver información acerca del recurso **Patient** en la [especificación FHIR](http://hl7.org/fhir/patient.html).
 
-Descargue ejemplos de recursos **Patient** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report).
+Descargue ejemplos de recursos **Patient** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Patient).
 
 ## 3.4. Recursos Practitioner
 
@@ -95,7 +95,7 @@ Dentro de los Practitioners de incluyen: médicos, dentistas, farmacéuticos, as
 
 Ver información acerca del recurso **Practitioner** en la [especificación FHIR](http://hl7.org/fhir/practitioner.html).
 
-Descargue ejemplos de recursos **Practitioner** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report).
+Descargue ejemplos de recursos **Practitioner** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Practitioner).
 
 ## 3.5. Recursos Organization
 
@@ -105,7 +105,7 @@ Los elementos de datos en el recurso Organization incluyen información de ident
 
 Ver información acerca del recurso **Organization** en la [especificación FHIR](http://hl7.org/fhir/organization.html).
 
-Descargue ejemplos de recursos **Organization** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report).
+Descargue ejemplos de recursos **Organization** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Organization).
 
 
 ## 3.6. Recursos Composition
@@ -116,21 +116,21 @@ Una composición es la estructura básica a partir de la cual se construyen los 
 
 Ver información acerca del recurso **Composition** en la [especificación FHIR](http://hl7.org/fhir/composition.html).
 
-Descargue ejemplos de recursos **Composition** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report).
+Descargue ejemplos de recursos **Composition** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Composition).
 
 ## 3.6.1. Recursos contenidos en el documento
 
 | Recurso  				| Especificación  | Ejemplos       |
 |:---------------------	|:---------------:|---------------:|
-|AllergyIntolerance		|[Ver especificación FHIR](http://hl7.org/fhir/allergyintolerance.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report)|
-|Condition				|[Ver especificación FHIR](http://hl7.org/fhir/condition.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report)|
-|Consent					|[Ver especificación FHIR](http://hl7.org/fhir/consent.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report)|
-|**Encounter**			|[Ver especificación FHIR](http://hl7.org/fhir/encounter.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report)|
-|FamilyMemberHistory	|[Ver especificación FHIR](http://hl7.org/fhir/familymemberhistory.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report)|
-|Medication				|[Ver especificación FHIR](http://hl7.org/fhir/medication.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report)|
-|MedicationRequest		|[Ver especificación FHIR](http://hl7.org/fhir/medicationrequest.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report)|
-|Observation				|[Ver especificación FHIR](http://hl7.org/fhir/observation.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report)|
-|ServiceRequest			|[Ver especificación FHIR](http://hl7.org/fhir/servicerequest.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report)|
+|AllergyIntolerance		|[Ver especificación FHIR](http://hl7.org/fhir/allergyintolerance.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/AllergyIntolerance)|
+|Condition				|[Ver especificación FHIR](http://hl7.org/fhir/condition.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Condition)|
+|Consent					|[Ver especificación FHIR](http://hl7.org/fhir/consent.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Consent)|
+|**Encounter**			|[Ver especificación FHIR](http://hl7.org/fhir/encounter.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Encounter)|
+|FamilyMemberHistory	|[Ver especificación FHIR](http://hl7.org/fhir/familymemberhistory.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/FamilyMemberHistory)|
+|Medication				|[Ver especificación FHIR](http://hl7.org/fhir/medication.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Medication)|
+|MedicationRequest		|[Ver especificación FHIR](http://hl7.org/fhir/medicationrequest.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/MedicationRequest)|
+|Observation				|[Ver especificación FHIR](http://hl7.org/fhir/observation.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Observation)|
+|ServiceRequest			|[Ver especificación FHIR](http://hl7.org/fhir/servicerequest.html)|[Ejemplos](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/ServiceRequest)|
 
 
 ## 3.7. Recursos Coverage
@@ -139,7 +139,7 @@ El recurso **Coverage** permite representar información de identificadores y de
 
 Ver información acerca del recurso **Coverage** en la [especificación FHIR](http://hl7.org/fhir/coverage.html).
 
-Descargue ejemplos de recursos **Coverage** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report).
+Descargue ejemplos de recursos **Coverage** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Coverage).
 
 
 ## 3.8. Recursos Bundle
@@ -158,8 +158,8 @@ El recurso **Bundle** es un contenedor para una colección de recursos, con los 
 
 Ver información acerca del recurso **Bundle** en la [especificación FHIR](http://hl7.org/fhir/bundle.html).
 
-Descargue ejemplos de recursos ** Bundle** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report).
+Descargue ejemplos de recursos **Bundle** en el [repositorio](https://github.com/HL7CO/minsalud-encounter-report/tree/main/Examples/Bundle).
 
-En el siguiente enlace, se encuentra un ejemplo del paquete de transmisión (Bundle), que contiene los recursos FHIR de ejemplo para la composición de este escenario, he incluye comentarios que explican su estructura [Ver ejemplo con comentarios](https://github.com/HL7CO/minsalud-encounter-report)
+En el siguiente enlace, se encuentra un ejemplo del paquete de transmisión (Bundle), que contiene los recursos FHIR de ejemplo para la composición de este escenario, he incluye comentarios que explican su estructura [Ver ejemplo con comentarios](https://github.com/HL7CO/minsalud-encounter-report/blob/main/Examples/Bundle/bundle-comentarios.xml)
 
-[< Volver a análisis del escenario](analisis-escenario.md) | [Inicio](Home.md) | [Ir a prueba de concepto >](prueba-concepto.md)
+[< Volver a análisis del escenario](https://github.com/HL7CO/minsalud-encounter-report/wiki/analisis-escenario) | [Inicio](https://github.com/HL7CO/minsalud-encounter-report/wiki/Home) | [Ir a prueba de concepto >](https://github.com/HL7CO/minsalud-encounter-report/wiki/prueba-concepto)
