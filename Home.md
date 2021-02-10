@@ -26,6 +26,7 @@ Aquí encontrará información para realizar una prueba de concepto de uso del e
     * HL7 Colombia <nathalia.ortega@hl7co.org>
 * **Versión:** 0.1.
 * **Fecha:** 2019 / Nov / 05
+* **Fecha de publicación en GitHub:** 2021 / Feb / 09
 * **Estándar:** HL7 FHIR R4.
 
 
