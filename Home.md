@@ -9,15 +9,14 @@ Aquí encontrará información para realizar una prueba de concepto de uso del e
 ## Contenido 
 
 1. Definición y alcance
-2. [Análisis del escenario](analisis-escenario.md)
-3. [Ejemplos de recursos](ejemplos-recursos.md)
-4. [Prueba de concepto](prueba-concepto.md)
-5. [Recomendaciones](recomendaciones.md)
+2. [Análisis del escenario](https://github.com/HL7CO/minsalud-encounter-report/wiki/analisis-escenario)
+3. [Ejemplos de recursos](https://github.com/HL7CO/minsalud-encounter-report/wiki/ejemplos-recursos)
+4. [Prueba de concepto](https://github.com/HL7CO/minsalud-encounter-report/wiki/prueba-concepto)
+5. [Recomendaciones](https://github.com/HL7CO/minsalud-encounter-report/wiki/recomendaciones)
 
 ## Agradecimientos
 
 * Sr Carlos Jorge Rodriguez Restrepo <cjrodriguez@rc-aci.com>
-
 ## Información general
 
 * **Organización:** HL7 Colombia
@@ -35,7 +34,9 @@ Aquí encontrará información para realizar una prueba de concepto de uso del e
 
 El alcance de la información contenida en este repositorio es facilitar un ejercicio académico de localización y refinamiento de recursos FHIR, para aplicarlos a un escenario de interoperabilidad específico.
 
-No se recomienda el uso en producción de derivaciones de los ejemplos de recursos FHIR asociados a este ejercicio.   
+No se recomienda el uso en producción de derivaciones de los ejemplos de recursos FHIR asociados a este ejercicio.  
+
+El escenario específico de interoperabilidad está basado en los anexos técnicos que hacen parte de la *Resolución del Ministerio de Salud y Protección Social colombiano, en la cual se establecen disposiciones para la interoperabilidad de la Historia Clínica Electrónica -IHCE*.
 
 Será necesario un análisis más detallado del escenario de interoperabilidad, prácticas, requisitos, regulaciones, factibilidad y elementos de dato, necesarios para definir un perfil que adapte los recursos FHIR al escenario particular.      
 
@@ -43,4 +44,4 @@ Será necesario un análisis más detallado del escenario de interoperabilidad, 
 
 A partir de un conjunto mínimo de datos, para un reporte regulatorio de registro de atención en salud, *¿cómo representar dicha información empleando estándares HL7 FHIR?*.
 
-[Ir a análisis del escenario >](analisis-escenario.md)
+[Ir a análisis del escenario >]([analisis-escenario.md](https://github.com/HL7CO/minsalud-encounter-report/wiki/analisis-escenario))
