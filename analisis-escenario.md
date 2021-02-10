@@ -1,4 +1,4 @@
-[< Volver a la página de inicio](Home.md) | [Ir a ejemplos de recursos >](ejemplos-recursos.md)
+[< Volver a la página de inicio](https://github.com/HL7CO/minsalud-encounter-report/wiki/Home) | [Ir a ejemplos de recursos >](https://github.com/HL7CO/minsalud-encounter-report/wiki/ejemplos-recursos)
 
 # 2. Análisis del escenario
 
@@ -140,4 +140,4 @@ Más información acerca de [JSON](https://es.wikipedia.org/wiki/JSON).
 
 Ver información acerca del uso del formato XML en la [especificación FHIR](http://hl7.org/fhir/json.html).
 
-[< Volver a la página de inicio](Home.md) | [Ir a ejemplos de recursos >](ejemplos-recursos.md)
+[< Volver a la página de inicio](https://github.com/HL7CO/minsalud-encounter-report/wiki/Home) | [Ir a ejemplos de recursos >](https://github.com/HL7CO/minsalud-encounter-report/wiki/ejemplos-recursos)
