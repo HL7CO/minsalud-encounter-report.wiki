@@ -1,4 +1,4 @@
-[< Volver a ejemplos de recursos](ejemplos-recursos.md) | [Inicio](Home.md) | [Ir a recomendaciones >](recomendaciones.md)
+[< Volver a ejemplos de recursos](https://github.com/HL7CO/minsalud-encounter-report/wiki/ejemplos-recursos) | [Inicio](https://github.com/HL7CO/minsalud-encounter-report/wiki/Home) | [Ir a recomendaciones >](https://github.com/HL7CO/minsalud-encounter-report/wiki/recomendaciones)
 
 
 # 4. Prueba de concepto
@@ -38,7 +38,7 @@ La URL de pruebas para FHIR R4 es: <https://try.smilecdr.com/baseR4/>
 
 ### 4.2.2. Atom
 
-Puede utilizar su editor de preferido.
+Puede utilizar su editor de preferido (ej: Visual Studio o VS Code).
 
 Atom es un editor de código, multiplataforma, bajo licencia MIT (free software).
 
@@ -175,4 +175,4 @@ Ver información acerca de **Operaciones RESTful API** en la [especificación FH
 [GET] https://try.smilecdr.com/baseR4/Patient/17b87319-eefc-4a61-ad9f-6dc6ec6be16e?_format=xml
 ```
 
-[< Volver a ejemplos de recursos](ejemplos-recursos.md) | [Inicio](Home.md) | [Ir a recomendaciones >](recomendaciones.md)
+[< Volver a ejemplos de recursos](https://github.com/HL7CO/minsalud-encounter-report/wiki/ejemplos-recursos) | [Inicio](https://github.com/HL7CO/minsalud-encounter-report/wiki/Home) | [Ir a recomendaciones >](https://github.com/HL7CO/minsalud-encounter-report/wiki/recomendaciones)
