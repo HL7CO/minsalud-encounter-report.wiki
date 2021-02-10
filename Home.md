@@ -45,4 +45,4 @@ Será necesario un análisis más detallado del escenario de interoperabilidad, 
 
 A partir de un conjunto mínimo de datos, para un reporte regulatorio de registro de atención en salud, *¿cómo representar dicha información empleando estándares HL7 FHIR?*.
 
-[Ir a análisis del escenario >]([analisis-escenario.md](https://github.com/HL7CO/minsalud-encounter-report/wiki/analisis-escenario))
+[Ir a análisis del escenario >](https://github.com/HL7CO/minsalud-encounter-report/wiki/analisis-escenario)
